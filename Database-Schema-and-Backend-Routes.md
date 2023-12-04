@@ -11,18 +11,19 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## User
 
-* A user may create, sign in and sign out of an account.
+* A user may create, log in and log out of an account.
   
+  * `POST /api/auth/signup`
   * `POST /api/auth/login`
   * `GET /api/auth/logout`
-  * `POST /api/auth/signup`
+  
 
 ## Songs
 
-* A logged in user may upload, play, pause, stop or delete their song.
+* A logged in user may upload, play, pause, stop or delete their song. A logged in user may update a songs information. 
   
-  * `GET /api/songs/play/<filename>`
   * `POST /api/songs/upload`
+  * `GET /api/songs/play/<filename>` 
   * `PUT /api/songs/:songsId/update`
   * `DELETE /api/songs/:songsId/delete`
   
