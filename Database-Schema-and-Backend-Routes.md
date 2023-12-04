@@ -20,7 +20,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Songs
 
-* A logged in user may upload, play, pause, stop or delete their song. A logged in user may update a songs information. 
+* A logged in user may upload, play, pause, stop or delete their song. 
+* A logged in user may update a songs information. 
   
   * `POST /api/songs/upload`
   * `GET /api/songs/play/<filename>` 
