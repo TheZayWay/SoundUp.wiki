@@ -5,9 +5,6 @@ In progress.
 ![SoundUp](https://github.com/TheZayWay/SoundUp/assets/121142977/79e34de0-faed-4c33-8be3-4372fab3fcd0)
 
 ## **Backend Routes**
-## API-Routes
-
-This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## User
 
