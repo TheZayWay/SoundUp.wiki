@@ -2,8 +2,7 @@ In progress.
 # **Database Schema and Backend Routes**
 ## **Database Schema**
 
-![SoundUp](https://github.com/TheZayWay/SoundUp/assets/121142977/dec9c7c7-7c3a-4872-9e17-f68eea0ed55e)
-
+![SoundUp](https://github.com/TheZayWay/SoundUp/assets/121142977/c90f4abd-8531-4ac0-a51a-3d09541d524d)
 
 ## **Backend Routes**
 ## API-Routes
