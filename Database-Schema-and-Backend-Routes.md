@@ -6,7 +6,7 @@ In progress.
 
 ## **Backend Routes**
 
-## User
+## Users
 
 * A user may create, log in and log out of an account.
   
