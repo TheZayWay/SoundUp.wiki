@@ -20,12 +20,23 @@ In progress.
 * A logged in user may upload, play, pause, stop or delete their song.
  
   * `POST /api/songs/upload`
-  * `GET /api/songs/play/<filename>`
+  * `GET /api/songs/play/uploads/path:<filename>`
   * `GET /api/songs/:songId`
-  * `DELETE /api/songs/:songId/delete`
+  * `DELETE /api/songs/<int:id>/delete`
   
 * A logged in user may update a songs information. 
   
-  * `PUT /api/songs/:songId/update`
+  * `PUT /api/songs/<int:id>/update`
+
+* Allows the user to view either all songs or a specified number of songs."
+  
+  * `GET /api/songs/`
+  * `GET /api/songs/title`
+  * `GET /api/songs/uploadedat`
+  * `GET /api/songs/<int:id>`
+  * `GET /api/songs/current`
+  
+
+
 
 
