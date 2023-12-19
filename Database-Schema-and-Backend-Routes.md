@@ -28,7 +28,7 @@ In progress.
   
   * `PUT /api/songs/<int:id>/update`
 
-* Allows the user to view either all songs or a specified number of songs."
+* Allows the user to view either all songs or a specified number of songs.
   
   * `GET /api/songs/`
   * `GET /api/songs/title`
